@@ -110,3 +110,56 @@ formCancel.addEventListener("click", function () {
 closeButton.addEventListener("click", function () {
     readBox.close();
 });
+
+// --- Płynny śnieg (HTML Canvas) z Dnia 5 ---
+const snowCanvas = document.getElementById("snowCanvas");
+const ctx = snowCanvas.getContext("2d");
+
+let snowW = (snowCanvas.width = window.innerWidth);
+let snowH = (snowCanvas.height = window.innerHeight);
+
+window.addEventListener("resize", function () {
+    snowW = snowCanvas.width = window.innerWidth;
+    snowH = snowCanvas.height = window.innerHeight;
+});
+
+const flakes = [];
+const flakeCount = 65;
+
+for (let i = 0; i < flakeCount; i++) {
+    flakes.push({
+        x: Math.random() * snowW,
+        y: Math.random() * snowH,
+        r: Math.random() * 2.5 + 1,
+        speed: Math.random() * 1.2 + 0.6,
+        drift: Math.random() * 2
+    });
+}
+
+function renderSnow() {
+    ctx.clearRect(0, 0, snowW, snowH);
+    ctx.fillStyle = "rgba(255, 255, 255, 0.85)";
+    ctx.beginPath();
+
+    for (let i = 0; i < flakeCount; i++) {
+        const f = flakes[i];
+        ctx.moveTo(f.x, f.y);
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2, true);
+    }
+    ctx.fill();
+
+    for (let i = 0; i < flakeCount; i++) {
+        const f = flakes[i];
+        f.y += f.speed;
+        f.x += Math.sin(f.y / 25 + f.drift) * 0.4;
+
+        if (f.y > snowH) {
+            f.y = -5;
+            f.x = Math.random() * snowW;
+        }
+    }
+
+    requestAnimationFrame(renderSnow);
+}
+
+renderSnow();

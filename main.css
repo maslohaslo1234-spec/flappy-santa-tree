@@ -16,7 +16,7 @@ h1 {
     margin-top: 0;
     margin-bottom: 8px;
     color: #ffd166;
-    font-size: 32px;
+    font-size: 38px;
 }
 
 #count {
@@ -38,7 +38,7 @@ h1 {
 
 #treeImage {
     display: block;
-    width: 340px;
+    width: 520px;
     max-width: 80vw;
     height: auto;
     image-rendering: pixelated;
@@ -55,11 +55,11 @@ button {
     color: #ffffff;
     border: 2px solid #ffd166;
     border-radius: 10px;
-    padding: 12px 22px;
-    font-size: 16px;
+    padding: 14px 28px;
+    font-size: 18px;
     font-weight: bold;
     cursor: pointer;
-    margin: 6px;
+    margin: 8px;
 }
 
 button:hover {
@@ -210,4 +210,14 @@ textarea:focus {
     font-style: italic;
     color: #ffd166;
     margin-bottom: 16px;
+}
+/* Płynny śnieg w tle */
+#snowCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 10;
 }

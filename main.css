@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #0d1b2e;
+    color: #fff8e7;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #ffd166;
+    font-size: 32px;
+}
+
+#count {
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+#hint {
+    color: #ffd166;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImage {
+    display: block;
+    width: 340px;
+    max-width: 80vw;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+    border-radius: 8px;
+    cursor: crosshair;
+}
+
+button {
+    background: #d62828;
+    color: #ffffff;
+    border: 2px solid #ffd166;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 6px;
+}
+
+button:hover {
+    background: #b81d1d;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+    border: 2px solid #ffd166;
+}
+
+.outline:hover {
+    background: rgba(255, 209, 102, 0.15);
+}
+
+.gift {
+    position: absolute;
+    width: 12%;
+    transform: translate(-50%, -50%);
+    image-rendering: pixelated;
+    cursor: pointer;
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+a {
+    color: #ffd166;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

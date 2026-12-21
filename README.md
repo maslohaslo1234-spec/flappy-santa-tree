@@ -1,4 +1,4 @@
-# 🎄 Decorate Flappy Santa's Tree!
+#  Decorate Flappy Santa's Tree!
 
 An interactive Christmas tree web application created for **Hack Club Advent Calendar (Day 7)**. Inspired by `colormytree.me`, friends and visitors can hang festive pixel-art presents on Flappy Santa's tree, leave holiday wishes, and read messages left by others in real-time!
 
@@ -7,9 +7,9 @@ Part of the ongoing **Flappy Santa** holiday project series.
 <img width="1871" height="951" alt="image" src="https://github.com/user-attachments/assets/1a90f0f0-c4ef-4034-8559-dd2b93149ce7" />
 
 
-## 🎮 Live Demo & Game
-- 🌐 **Live Tree Website:** [https://maslohaslo1234-spec.github.io/flappy-santa-tree/](https://maslohaslo1234-spec.github.io/flappy-santa-tree/)
-- 🕹️ **Play Flappy Santa on itch.io:** [https://maslohaslo.itch.io/flappy-santa](https://maslohaslo.itch.io/flappy-santa)
+##  Live Demo & Game
+-  **Live Tree Website:** [https://maslohaslo1234-spec.github.io/flappy-santa-tree/](https://maslohaslo1234-spec.github.io/flappy-santa-tree/)
+-  **Play Flappy Santa on itch.io:** [https://maslohaslo.itch.io/flappy-santa](https://maslohaslo.itch.io/flappy-santa)
 
 ---
 
@@ -22,7 +22,7 @@ Part of the ongoing **Flappy Santa** holiday project series.
 
 ---
 
-## 🛠️ Built With
+##  Built With
 - **HTML5:** Semantic structure, `<canvas>`, and `<dialog>` pop-ups
 - **CSS3:** Responsive layout, pixelated image rendering, festive night theme
 - **JavaScript (Vanilla ES6):** Coordinate math, DOM manipulation, live event listeners

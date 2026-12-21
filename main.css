@@ -101,3 +101,113 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+/* Styl okienek pop-up (dialog) */
+dialog {
+    background: #132438;
+    color: #fff8e7;
+    border: 3px solid #ffd166;
+    border-radius: 14px;
+    padding: 24px;
+    max-width: 380px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: #ffd166;
+    font-size: 22px;
+}
+
+/* Ukrycie kropek radio buttonów i ostylowanie wyboru prezentu */
+#picker {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    image-rendering: pixelated;
+    transition: transform 0.15s, border-color 0.15s;
+}
+
+#picker img:hover {
+    transform: scale(1.1);
+}
+
+#picker input:checked + img {
+    border-color: #ffd166;
+    background: rgba(255, 209, 102, 0.2);
+    transform: scale(1.15);
+}
+
+/* Pola tekstowe w formularzu */
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    background: #0d1b2e;
+    color: #ffffff;
+    border: 2px solid #4a6fa5;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: none;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ffd166;
+}
+
+.note {
+    font-size: 12px;
+    color: #a8b9cc;
+    margin: 10px 0 16px 0;
+}
+
+/* Okienko odczytu wiadomości (#readBox) */
+#readBox img {
+    display: block;
+    margin: 0 auto 12px auto;
+    image-rendering: pixelated;
+}
+
+#readMessage {
+    font-size: 18px;
+    margin: 12px 0;
+    word-wrap: break-word;
+}
+
+#readName {
+    font-style: italic;
+    color: #ffd166;
+    margin-bottom: 16px;
+}
